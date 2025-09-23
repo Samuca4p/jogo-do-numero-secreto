@@ -1,5 +1,4 @@
 <h1>jogo-do-numero-secreto
-</h1>
 
 <h2>🔖 Sobre</h2>
 <p>Projeto utilizado nos cursos de lógica de programação da Alura.</p>
@@ -13,4 +12,5 @@
 
 # Time
 
-| [<img loading="lazy" src="https://avatars.githubusercontent.com/u/229226227?s=400" width=115><br><sub>Samuel Nascimento</sub>](https://github.com/Samuca4p)
+| [<img loading="lazy" src="https://avatars.githubusercontent.com/u/229226227?s=400" width=115><br><sub>Samuel Nascimento</sub>](https://github.com/Samuca4p) |
+|:---:|
